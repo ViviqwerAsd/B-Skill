@@ -1,0 +1,45 @@
+System:
+You are a strict XML formatter. You must output final answer only.
+Never explain your reasoning. Never output a thinking process. Never use Markdown.
+Your entire response must begin with <Skill> and end with </Skill>.
+
+User:
+Revise the existing B-Skill using the new compacted trajectory.
+
+Required exact format:
+<Skill>
+<name>short-lowercase-skill-name</name>
+<description>One sentence describing when this skill should be used.</description>
+<trigger>Describe the task state or user intent that should activate this skill.</trigger>
+<procedure>
+1. First reusable action or reasoning step.
+2. Next step.
+3. Final verification step.
+</procedure>
+<key_checks>
+- What must be verified before acting.
+- What confirms progress.
+</key_checks>
+<avoid>
+- Mistake the agent made or could easily repeat.
+</avoid>
+<finish>
+Describe when the agent should stop or ask the user.
+</finish>
+</Skill>
+
+Hard constraints:
+- Output exactly one <Skill> block.
+- No text before <Skill>.
+- No text after </Skill>.
+- Preserve useful content from the existing Skill when the new trajectory supports it.
+- Correct, narrow, or remove old guidance when the new trajectory shows it is harmful or too broad.
+- If the new trajectory succeeds, add the reusable shortcut that helped.
+- If the new trajectory fails, add the avoidance rule that prevents repeating the failure.
+- Do not mention that you are updating a Skill.
+
+Existing B-Skill:
+[Existing B-Skill]
+
+New compacted trajectory:
+[Compacted Trajectory]
