@@ -104,7 +104,8 @@ Use a fresh trajectory for each revision. The CLI also accepts a rollout JSONL f
 ```bibtex
 @misc{wang2026bskill,
   title         = {{B-Skill}: Training an {LLM} to Generate Agent Skills Through Bayesian Updating},
-  author        = {Wang, Xinyi and Han, Jinyi and Jiang, Zishang and Li, Tingyun and Liang, Jiaqing},
+  author        = {Xinyi Wang and Jinyi Han and Zishang Jiang and
+                   Tingyun Li and Jiaqing Liang},
   year          = {2026},
   eprint        = {2612.09352},
   archivePrefix = {arXiv},
