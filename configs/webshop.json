@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "name": "qwen-webshop-train",
+      "kind": "jsonl",
+      "split": "train",
+      "dataset": "webshop",
+      "path": "outputs/webshop-qwen.jsonl"
+    }
+  ]
+}

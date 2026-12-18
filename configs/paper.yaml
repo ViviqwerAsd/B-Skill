@@ -1,0 +1,51 @@
+# Training and evaluation settings (Appendix A).
+skill_model:
+  initialization: Qwen2.5-7B
+  full_parameter_update: true
+
+feedback_models:
+  - Qwen3.6-27B
+  - Gemma-4-31B-it
+
+evaluation_models:
+  - Qwen3-4B
+  - Gemma-4-12B-it
+
+data:
+  sft_total: 9570
+  sft_creation: 5053
+  sft_revision: 4517
+  rl_total: 10472
+  rl_interactive: 7472
+  rl_searchqa: 3000
+  source_and_evaluation_tasks_overlap: false
+
+sft:
+  epochs: 1
+  learning_rate: 1.0e-5
+  precision: bfloat16
+  warmup_ratio: 0.03
+  gradient_accumulation_steps: 8
+  max_length: 8192
+
+rl:
+  optimizer: AdamW
+  global_steps: 200
+  learning_rate: 1.0e-6
+  batch_size: 16
+  candidates_per_context: 8
+  response_length: 4096
+  sampling_temperature: 1.0
+  top_p: 1.0
+  clip_range: 0.2
+  reference_kl_coefficient: 0.001
+  nu: 0.2
+  rho: 1.0
+  sft_score_epsilon: 0.01
+  feedback_temperature: 0.6
+  feedback_top_p: 0.95
+
+evaluation:
+  temperature: 0.4
+  explicit_thinking: false
+  seeds: [0, 1, 2]
