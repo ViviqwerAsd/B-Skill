@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use B-Skill, please cite the paper below."
+title: "B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating"
+type: software
+license: MIT
+repository-code: "https://github.com/ViviqwerAsd/B-Skill"
+authors:
+  - family-names: Wang
+    given-names: Xinyi
+  - family-names: Han
+    given-names: Jinyi
+  - family-names: Jiang
+    given-names: Zishang
+  - family-names: Li
+    given-names: Tingyun
+  - family-names: Liang
+    given-names: Jiaqing
+preferred-citation:
+  type: article
+  title: "B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating"
+  authors:
+    - family-names: Wang
+      given-names: Xinyi
+    - family-names: Han
+      given-names: Jinyi
+    - family-names: Jiang
+      given-names: Zishang
+    - family-names: Li
+      given-names: Tingyun
+    - family-names: Liang
+      given-names: Jiaqing
+  journal: "arXiv preprint arXiv:2612.09352"
+  year: 2026
+  doi: "10.48550/arXiv.2612.09352"
+  url: "https://arxiv.org/abs/2612.09352"
