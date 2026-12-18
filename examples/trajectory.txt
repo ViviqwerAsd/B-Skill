@@ -1,0 +1,11 @@
+Task: Find a 30 cm stainless steel shelf for less than $35.
+Outcome: failure
+
+1. ACTION: search[stainless steel shelf]
+2. OBSERVATION: Shelf A, 30 cm, $42. Shelf B, 30 cm, $31.
+3. ACTION: click[Shelf A]
+4. OBSERVATION: Price $42. The 30 cm option is in stock.
+5. ACTION: click[Back to Search]
+6. ACTION: search[stainless steel shelf]
+7. ACTION: click[Shelf A]
+8. OBSERVATION: The step budget expires without a purchase.

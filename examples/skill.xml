@@ -1,0 +1,13 @@
+<Skill>
+<name>track-rejected-options</name>
+<description>Check hard constraints before revisiting a search result.</description>
+<trigger>Choosing among products with a strict budget and size requirement.</trigger>
+<procedure>
+1. Read the required material, dimensions and price ceiling.
+2. Inspect each distinct result and mark any violated constraint.
+3. If all visible results have been rejected, change the query or advance a page.
+</procedure>
+<key_checks>Verify price, material and dimensions for the selected variant.</key_checks>
+<avoid>Do not reopen a rejected option unless its price or configuration changes.</avoid>
+<finish>Stop only when every hard constraint is verified or no viable result remains.</finish>
+</Skill>

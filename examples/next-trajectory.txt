@@ -1,0 +1,9 @@
+Task: Find a white metal shelf no wider than 45 cm for under $40.
+Outcome: failure
+
+1. ACTION: search[white metal shelf]
+2. OBSERVATION: Shelf C starts at $32. The default width is 60 cm.
+3. ACTION: click[40 cm]
+4. OBSERVATION: The new price is $46.
+5. ACTION: click[Buy Now]
+6. OBSERVATION: The selected variant is above budget.
