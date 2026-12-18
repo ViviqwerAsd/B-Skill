@@ -1,0 +1,5 @@
+# CPU-side data preparation and evaluation clients. See docs/training.md for GPU dependencies.
+pandas>=2.2,<4
+pyarrow>=16
+requests>=2.32
+omegaconf>=2.3,<3
